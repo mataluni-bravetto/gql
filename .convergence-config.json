@@ -1,0 +1,12 @@
+{
+  "name": "gql",
+  "description": "GraphQL service & tools for validation, autocomplete, and query helpers",
+  "type": "node-package",
+  "packageBoundaries": ["src"],
+  "mcpServers": [],
+  "github": {
+    "owner": "Mayank1791989",
+    "repo": "gql",
+    "branch": "main"
+  }
+}
